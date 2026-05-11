@@ -1,0 +1,16 @@
+  995  exit
+  996  cd ..
+  997  brew services start mysql
+  998  brew services
+  999  brew services stop mysql
+ 1000  /Users/huyduong/Documents/GitHub/StudySmash/backend/venv/bin/normalizer ; exit;
+ 1001  ls
+ 1002  cd Desktop
+ 1003  ls
+ 1004  cd SJSU
+ 1005  ls
+ 1006  cd ..
+ 1007  mkdir cs149
+ 1008  ls
+ 1009  cd cs149
+ 1010  ls

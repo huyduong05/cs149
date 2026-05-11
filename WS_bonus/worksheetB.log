@@ -1,0 +1,16 @@
+ 1056  make qemu
+ 1057  make clean
+ 1058  make TOOLPREFIX=riscv64-elf- qemu
+ 1059  make qemu
+ 1060  riscv64-unknown-elf-gcc --version\nqemu-system-riscv64 --version
+ 1061  make clean\nmake TOOLPREFIX=riscv64-elf- qemu
+ 1062  make qemu
+ 1063  make clean\nmake TOOLPREFIX=riscv64-elf- qemu
+ 1064  perl -pi -e 's/^rwsbrk\(\)/rwsbrk(char *s)/' user/usertests.c\nmake clean\nmake qemu
+ 1065  cd user
+ 1066  ls
+ 1067  touch sleep.c
+ 1068  make qemu
+ 1069  cd ..
+ 1070  make qemu
+ 1071  ./grade-lab-util sleep
