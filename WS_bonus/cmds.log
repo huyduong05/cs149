@@ -1,0 +1,16 @@
+ 1014  pwd
+ 1015  cd ~
+ 1016  cd Desktop
+ 1017  ls -latr; cd cs149
+ 1018  git init
+ 1019  git remote add origin https://github.com/huyduong05/cs149.git
+ 1020  git config --global user.email "huydduong05@gmail.com"
+ 1021  git config --global user.name "huyduong05"
+ 1022  mkdir WS_bonus
+ 1023  cd WS_bonus
+ 1024  git add .
+ 1025  wget -O out.pdf https://tinyurl.com/yy94jltt
+ 1026  curl -O out.pdf https://tinyurl.com/yy94jltt
+ 1027  brew install wget
+ 1028  wget -O out.pdf https://tinyurl.com/yy94jltt
+ 1029  ls -latr
